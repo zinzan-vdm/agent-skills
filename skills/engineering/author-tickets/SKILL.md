@@ -34,14 +34,6 @@ This skill is for planning only.
 
 A ticket body is a prompt that must survive its author.
 It carries the same six blocks as a prompt to a model.
-The conditions of use differ.
-
-| Condition | Prompt | Ticket |
-|-----------|--------|--------|
-| Author present at execution | Yes | No, or unknown |
-| Lifetime | One session | Weeks to months |
-| Reviewed before use | Rarely | Always |
-| Carries state | No | `status`, `parent` |
 
 The reader may not be able to ask you a question.
 Whether the reader can reach you is set when the ticket is executed.
@@ -60,11 +52,8 @@ The six blocks map onto the sections of the ticket body.
 | DONE | The checks that prove the work | Acceptance Criteria |
 | OUTPUT | What must exist afterwards | Deliverable |
 
-Two sections have no block:
-
-- `Limits` is the bounds rule given its own section. A reader skims prose.
-  A reader does not skim a heading.
-- `Open Questions` is ticket state. It exists only while the ticket is `draft`.
+Two sections carry no block. `Limits` holds the bounds rule. `Open Questions`
+holds ticket state, and exists only while the ticket is `draft`.
 
 ## Skills this leans on
 

@@ -113,7 +113,7 @@ Read all three lists before you write code.
   question to the author. When the author is unreachable, record the assumption
   in the work product and mark the related criterion unverified.
 
-Do not treat a limit as advice. A limit is a condition of the ticket.
+A limit is a condition of the ticket.
 
 ### Step 6: Read the Reference Material
 
