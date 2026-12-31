@@ -2,7 +2,7 @@
 name: ticketing-beans
 description: Prime the agent to use Beans as the project ticketing tool.
 metadata:
-  version: "1.0"
+  version: "1.1"
   author: Zinzan van der Merwe
 ---
 
@@ -19,6 +19,23 @@ Issues (beans) are Markdown files with YAML frontmatter.
 They live in a `.beans` directory in the project.
 
 Project page: https://github.com/hmans/beans
+
+## Ticket format and statuses
+
+Beans stores the ticket. It does not define the body.
+
+- The body format is the `author-tickets` skill.
+- Reading a ticket is the `use-tickets` skill.
+- `beans prime` is canonical for the status list, the types, and the commands.
+
+Two statuses carry a meaning that the body depends on:
+
+- `draft` holds a ticket with an unanswered question. The question sits in the
+  Open Questions section.
+- `todo` means ready to build. No open question remains.
+
+Do not let a ticket enter `todo` with an open question.
+An executor reads `todo` as ready.
 
 ## Session start
 
@@ -57,11 +74,14 @@ For a project directory called `meety`:
 - `project.name` is `meety`
 - `beans.prefix` is `meety`
 
+Set `beans.default_status` to `draft`.
+A new bean is authored, not ready.
+Promote a bean to `todo` when its open questions are answered.
+
 All other fields have defaults that work without changes:
 
 - `beans.path` defaults to `.beans`
 - `beans.id_length` defaults to 4
-- `beans.default_status` defaults to `todo`
 - `beans.default_type` defaults to `task`
 
 Edit `.beans.yml` after `beans init`.
